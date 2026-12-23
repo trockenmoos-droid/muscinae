@@ -62,7 +62,7 @@ jobs:
           else
             cp "$ART/Standalone/MUSCINAE" "$OUT/"
           fi
-          cp README.md "$OUT/"
+          cp README.md LICENSE "$OUT/"
           cp docs/MANUAL.md "$OUT/"
           cd dist && cmake -E tar cf "${{ matrix.artefact }}.zip" --format=zip "${{ matrix.artefact }}"
 

@@ -135,3 +135,11 @@ See **[docs/MANUAL.md](docs/MANUAL.md)** for the complete guide.
 ---
 
 MUSCINAE · trockenmoos audio plugins · code written with Claude (Anthropic) from concept and testing by trockenmoos.
+
+## Licence
+
+MUSCINAE is free software: you can redistribute it and/or modify it under the terms of the **GNU Affero General Public License, version 3**, as published by the Free Software Foundation. See [LICENSE](LICENSE) for the full text.
+
+The plugin is built with [JUCE](https://juce.com), used here under the AGPLv3 arm of its dual licence, together with the Steinberg VST3 SDK that ships with JUCE. Choosing AGPLv3 is what keeps those licences compatible, and it is why the complete source is published here.
+
+It comes with no warranty.
